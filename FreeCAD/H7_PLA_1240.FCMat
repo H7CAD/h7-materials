@@ -1,0 +1,33 @@
+---
+# H7 CAD Official Material Library v2.0 (Native FreeCAD 1.0+ / 26.3 YAML)
+General:
+  UUID: "860bfdec-e0b3-5464-8613-a06687b6d561"
+  Name: "H7_PLA_1240"
+  Author: "H7 CAD"
+  License: "CC-BY-4.0"
+  Description: "Acide polylactique PLA (impression 3D, teinte Orange H7) - Bibliotheque officielle H7 CAD (1240 kg/m3)"
+  SourceURL: "https://h7cad.be"
+  ReferenceSource: "Polymere FDM (PLA)"
+Models:
+  Linear Elastic:
+    UUID: "7b561d1d-fb9b-44f6-9da9-56a4f74d7536"
+    Density: "1240 kg/m^3"
+    PoissonRatio: "0.36"
+    ShearModulus: "1.2868 GPa"
+    UltimateTensileStrength: "55 MPa"
+    YieldStrength: "50 MPa"
+    YoungsModulus: "3.5 GPa"
+  Thermal:
+    UUID: "9959d007-a970-4ea7-bae4-3eb1b8b883c7"
+    SpecificHeat: "1800 J/kg/K"
+    ThermalConductivity: "0.13 W/m/K"
+    ThermalExpansionCoefficient: "68 µm/m/K"
+AppearanceModels:
+  Basic Rendering:
+    UUID: "f006c7e4-35b7-43d5-bbf9-c5d572309e6e"
+    AmbientColor: "(0.321, 0.121, 0.016, 1.0)"
+    DiffuseColor: "(0.918, 0.345, 0.047, 1.0)"
+    EmissiveColor: "(0.0, 0.0, 0.0, 1.0)"
+    Shininess: "0.4"
+    SpecularColor: "(0.450, 0.450, 0.450, 1.0)"
+    Transparency: "0"

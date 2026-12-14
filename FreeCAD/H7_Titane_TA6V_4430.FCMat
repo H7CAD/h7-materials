@@ -1,0 +1,33 @@
+---
+# H7 CAD Official Material Library v2.0 (Native FreeCAD 1.0+ / 26.3 YAML)
+General:
+  UUID: "3cb96fab-ace4-5aba-876c-8e36af72c675"
+  Name: "H7_Titane_TA6V_4430"
+  Author: "H7 CAD"
+  License: "CC-BY-4.0"
+  Description: "Alliage de titane TA6V / Ti-6Al-4V - Bibliotheque officielle H7 CAD (4430 kg/m3)"
+  SourceURL: "https://h7cad.be"
+  ReferenceSource: "ISO 5832-3 (Ti-6Al-4V)"
+Models:
+  Linear Elastic:
+    UUID: "7b561d1d-fb9b-44f6-9da9-56a4f74d7536"
+    Density: "4430 kg/m^3"
+    PoissonRatio: "0.34"
+    ShearModulus: "42.5373 GPa"
+    UltimateTensileStrength: "950 MPa"
+    YieldStrength: "880 MPa"
+    YoungsModulus: "114 GPa"
+  Thermal:
+    UUID: "9959d007-a970-4ea7-bae4-3eb1b8b883c7"
+    SpecificHeat: "526 J/kg/K"
+    ThermalConductivity: "6.7 W/m/K"
+    ThermalExpansionCoefficient: "8.6 µm/m/K"
+AppearanceModels:
+  Basic Rendering:
+    UUID: "f006c7e4-35b7-43d5-bbf9-c5d572309e6e"
+    AmbientColor: "(0.195, 0.189, 0.181, 1.0)"
+    DiffuseColor: "(0.557, 0.541, 0.518, 1.0)"
+    EmissiveColor: "(0.0, 0.0, 0.0, 1.0)"
+    Shininess: "0.55"
+    SpecularColor: "(0.740, 0.729, 0.712, 1.0)"
+    Transparency: "0"

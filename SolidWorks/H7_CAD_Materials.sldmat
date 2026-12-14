@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mstns:materials xmlns:mstns="http://www.solidworks.com/sldmaterials" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:sldcolorswatch="http://www.solidworks.com/sldcolorswatch" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2008.03">
+  <curves id="curve0">
+    <point x="1.000000" y="1.000000"/>
+  </curves>
+  <classification name="H7 CAD - Metaux">
+    <material name="H7_Acier_S235_7850" matid="1" description="Acier de construction EN 10025-2 (S235JR) - Bibliotheque officielle H7 CAD (7850 kg/m3)" propertysource="H7 CAD Standard v2.0 (h7cad.be)" appdata="">
+      <xhatch name="ANSI32" angle="0.000000" scale="1.000000"/>
+      <shaders/>
+      <swatchcolor RGB="7A8591">
+        <sldcolorswatch:Optical Ambient="0.450000" Transparency="0.000000" Diffuse="0.650000" Specularity="0.600000" Shininess="0.600000" Emission="0.000000"/>
+      </swatchcolor>
+      <physicalproperties>
+        <EX displayname="Module d'elasticite" value="2.100000e+11" usepropertycurve="0"/>
+        <NUXY displayname="Coefficient de Poisson" value="0.300000" usepropertycurve="0"/>
+        <GXY displayname="Module de cisaillement" value="8.076923e+10" usepropertycurve="0"/>
+        <DENS displayname="Masse volumique" value="7850.000000" usepropertycurve="0"/>
+        <SIGXT displayname="Limite de traction" value="3.600000e+08" usepropertycurve="0"/>
+        <SIGYLD displayname="Limite d'elasticite" value="2.350000e+08" usepropertycurve="0"/>
+        <ALPX displayname="Coefficient de dilatation thermique" value="1.200000e-05" usepropertycurve="0"/>
+        <KX displayname="Conductivite thermique" value="50.000000" usepropertycurve="0"/>
+        <C displayname="Chaleur specifique" value="470.000000" usepropertycurve="0"/>
+      </physicalproperties>
+      <custom/>
+    </material>
+    <material name="H7_Inox_304_8000" matid="2" description="Acier inoxydable austenitique AISI 304 / EN 1.4301 - Bibliotheque officielle H7 CAD (8000 kg/m3)" propertysource="H7 CAD Standard v2.0 (h7cad.be)" appdata="">
+      <xhatch name="ANSI32" angle="0.000000" scale="1.000000"/>
+      <shaders/>
+      <swatchcolor RGB="C4CCD4">
+        <sldcolorswatch:Optical Ambient="0.450000" Transparency="0.000000" Diffuse="0.650000" Specularity="0.600000" Shininess="0.780000" Emission="0.000000"/>
+      </swatchcolor>
+      <physicalproperties>
+        <EX displayname="Module d'elasticite" value="1.930000e+11" usepropertycurve="0"/>
+        <NUXY displayname="Coefficient de Poisson" value="0.290000" usepropertycurve="0"/>
+        <GXY displayname="Module de cisaillement" value="7.480620e+10" usepropertycurve="0"/>
+        <DENS displayname="Masse volumique" value="8000.000000" usepropertycurve="0"/>
+        <SIGXT displayname="Limite de traction" value="5.150000e+08" usepropertycurve="0"/>
+        <SIGYLD displayname="Limite d'elasticite" value="2.050000e+08" usepropertycurve="0"/>
+        <ALPX displayname="Coefficient de dilatation thermique" value="1.720000e-05" usepropertycurve="0"/>
+        <KX displayname="Conductivite thermique" value="16.200000" usepropertycurve="0"/>
+        <C displayname="Chaleur specifique" value="500.000000" usepropertycurve="0"/>
+      </physicalproperties>
+      <custom/>
+    </material>
+    <material name="H7_Fonte_GJL250_7200" matid="3" description="Fonte a graphite lamellaire EN-GJL-250 - Bibliotheque officielle H7 CAD (7200 kg/m3)" propertysource="H7 CAD Standard v2.0 (h7cad.be)" appdata="">
+      <xhatch name="ANSI31" angle="0.000000" scale="1.000000"/>
+      <shaders/>
+      <swatchcolor RGB="434952">
+        <sldcolorswatch:Optical Ambient="0.450000" Transparency="0.000000" Diffuse="0.650000" Specularity="0.600000" Shininess="0.250000" Emission="0.000000"/>
+      </swatchcolor>
+      <physicalproperties>
+        <EX displayname="Module d'elasticite" value="1.150000e+11" usepropertycurve="0"/>
+        <NUXY displayname="Coefficient de Poisson" value="0.260000" usepropertycurve="0"/>
+        <GXY displayname="Module de cisaillement" value="4.563492e+10" usepropertycurve="0"/>
+        <DENS displayname="Masse volumique" value="7200.000000" usepropertycurve="0"/>
+        <SIGXT displayname="Limite de traction" value="2.500000e+08" usepropertycurve="0"/>
+        <SIGYLD displayname="Limite d'elasticite" value="1.650000e+08" usepropertycurve="0"/>
+        <ALPX displayname="Coefficient de dilatation thermique" value="1.100000e-05" usepropertycurve="0"/>
+        <KX displayname="Conductivite thermique" value="46.000000" usepropertycurve="0"/>
+        <C displayname="Chaleur specifique" value="460.000000" usepropertycurve="0"/>
+      </physicalproperties>
+      <custom/>
+    </material>
+    <material name="H7_Alu_6061_2700" matid="4" description="Alliage d'aluminium EN AW-6061-T6 - Bibliotheque officielle H7 CAD (2700 kg/m3)" propertysource="H7 CAD Standard v2.0 (h7cad.be)" appdata="">
+      <xhatch name="ANSI38" angle="0.000000" scale="1.000000"/>
+      <shaders/>
+      <swatchcolor RGB="D8DFE6">
+        <sldcolorswatch:Optical Ambient="0.450000" Transparency="0.000000" Diffuse="0.650000" Specularity="0.600000" Shininess="0.700000" Emission="0.000000"/>
+      </swatchcolor>
+      <physicalproperties>
+        <EX displayname="Module d'elasticite" value="6.900000e+10" usepropertycurve="0"/>
+        <NUXY displayname="Coefficient de Poisson" value="0.330000" usepropertycurve="0"/>
+        <GXY displayname="Module de cisaillement" value="2.593985e+10" usepropertycurve="0"/>
+        <DENS displayname="Masse volumique" value="2700.000000" usepropertycurve="0"/>
+        <SIGXT displayname="Limite de traction" value="3.100000e+08" usepropertycurve="0"/>
+        <SIGYLD displayname="Limite d'elasticite" value="2.760000e+08" usepropertycurve="0"/>
+        <ALPX displayname="Coefficient de dilatation thermique" value="2.360000e-05" usepropertycurve="0"/>
+        <KX displayname="Conductivite thermique" value="167.000000" usepropertycurve="0"/>
+        <C displayname="Chaleur specifique" value="896.000000" usepropertycurve="0"/>
+      </physicalproperties>
+      <custom/>
+    </material>
+    <material name="H7_Titane_TA6V_4430" matid="5" description="Alliage de titane TA6V / Ti-6Al-4V - Bibliotheque officielle H7 CAD (4430 kg/m3)" propertysource="H7 CAD Standard v2.0 (h7cad.be)" appdata="">
+      <xhatch name="ANSI31" angle="0.000000" scale="1.000000"/>
+      <shaders/>
+      <swatchcolor RGB="8E8A84">
+        <sldcolorswatch:Optical Ambient="0.450000" Transparency="0.000000" Diffuse="0.650000" Specularity="0.600000" Shininess="0.550000" Emission="0.000000"/>
+      </swatchcolor>
+      <physicalproperties>
+        <EX displayname="Module d'elasticite" value="1.140000e+11" usepropertycurve="0"/>
+        <NUXY displayname="Coefficient de Poisson" value="0.340000" usepropertycurve="0"/>
+        <GXY displayname="Module de cisaillement" value="4.253731e+10" usepropertycurve="0"/>
+        <DENS displayname="Masse volumique" value="4430.000000" usepropertycurve="0"/>
+        <SIGXT displayname="Limite de traction" value="9.500000e+08" usepropertycurve="0"/>
+        <SIGYLD displayname="Limite d'elasticite" value="8.800000e+08" usepropertycurve="0"/>
+        <ALPX displayname="Coefficient de dilatation thermique" value="8.600000e-06" usepropertycurve="0"/>
+        <KX displayname="Conductivite thermique" value="6.700000" usepropertycurve="0"/>
+        <C displayname="Chaleur specifique" value="526.000000" usepropertycurve="0"/>
+      </physicalproperties>
+      <custom/>
+    </material>
+    <material name="H7_Laiton_CuZn39_8500" matid="6" description="Laiton de decolletage CuZn39Pb3 / CW614N - Bibliotheque officielle H7 CAD (8500 kg/m3)" propertysource="H7 CAD Standard v2.0 (h7cad.be)" appdata="">
+      <xhatch name="ANSI33" angle="0.000000" scale="1.000000"/>
+      <shaders/>
+      <swatchcolor RGB="D4AF50">
+        <sldcolorswatch:Optical Ambient="0.450000" Transparency="0.000000" Diffuse="0.650000" Specularity="0.600000" Shininess="0.720000" Emission="0.000000"/>
+      </swatchcolor>
+      <physicalproperties>
+        <EX displayname="Module d'elasticite" value="9.700000e+10" usepropertycurve="0"/>
+        <NUXY displayname="Coefficient de Poisson" value="0.340000" usepropertycurve="0"/>
+        <GXY displayname="Module de cisaillement" value="3.619403e+10" usepropertycurve="0"/>
+        <DENS displayname="Masse volumique" value="8500.000000" usepropertycurve="0"/>
+        <SIGXT displayname="Limite de traction" value="4.000000e+08" usepropertycurve="0"/>
+        <SIGYLD displayname="Limite d'elasticite" value="1.600000e+08" usepropertycurve="0"/>
+        <ALPX displayname="Coefficient de dilatation thermique" value="2.050000e-05" usepropertycurve="0"/>
+        <KX displayname="Conductivite thermique" value="123.000000" usepropertycurve="0"/>
+        <C displayname="Chaleur specifique" value="380.000000" usepropertycurve="0"/>
+      </physicalproperties>
+      <custom/>
+    </material>
+    <material name="H7_Cuivre_CuETP_8950" matid="7" description="Cuivre electrolytique Cu-ETP / CW004A - Bibliotheque officielle H7 CAD (8950 kg/m3)" propertysource="H7 CAD Standard v2.0 (h7cad.be)" appdata="">
+      <xhatch name="ANSI33" angle="0.000000" scale="1.000000"/>
+      <shaders/>
+      <swatchcolor RGB="C8754B">
+        <sldcolorswatch:Optical Ambient="0.450000" Transparency="0.000000" Diffuse="0.650000" Specularity="0.600000" Shininess="0.750000" Emission="0.000000"/>
+      </swatchcolor>
+      <physicalproperties>
+        <EX displayname="Module d'elasticite" value="1.170000e+11" usepropertycurve="0"/>
+        <NUXY displayname="Coefficient de Poisson" value="0.340000" usepropertycurve="0"/>
+        <GXY displayname="Module de cisaillement" value="4.365672e+10" usepropertycurve="0"/>
+        <DENS displayname="Masse volumique" value="8950.000000" usepropertycurve="0"/>
+        <SIGXT displayname="Limite de traction" value="2.200000e+08" usepropertycurve="0"/>
+        <SIGYLD displayname="Limite d'elasticite" value="7.000000e+07" usepropertycurve="0"/>
+        <ALPX displayname="Coefficient de dilatation thermique" value="1.650000e-05" usepropertycurve="0"/>
+        <KX displayname="Conductivite thermique" value="390.000000" usepropertycurve="0"/>
+        <C displayname="Chaleur specifique" value="385.000000" usepropertycurve="0"/>
+      </physicalproperties>
+      <custom/>
+    </material>
+  </classification>
+  <classification name="H7 CAD - Polymeres">
+    <material name="H7_POM_1410" matid="8" description="Polyoxymethylene copolymere POM-C (usinage) - Bibliotheque officielle H7 CAD (1410 kg/m3)" propertysource="H7 CAD Standard v2.0 (h7cad.be)" appdata="">
+      <xhatch name="ANSI37" angle="0.000000" scale="1.000000"/>
+      <shaders/>
+      <swatchcolor RGB="F1F3F5">
+        <sldcolorswatch:Optical Ambient="0.450000" Transparency="0.000000" Diffuse="0.650000" Specularity="0.250000" Shininess="0.350000" Emission="0.000000"/>
+      </swatchcolor>
+      <physicalproperties>
+        <EX displayname="Module d'elasticite" value="2.800000e+09" usepropertycurve="0"/>
+        <NUXY displayname="Coefficient de Poisson" value="0.350000" usepropertycurve="0"/>
+        <GXY displayname="Module de cisaillement" value="1.037037e+09" usepropertycurve="0"/>
+        <DENS displayname="Masse volumique" value="1410.000000" usepropertycurve="0"/>
+        <SIGXT displayname="Limite de traction" value="6.500000e+07" usepropertycurve="0"/>
+        <SIGYLD displayname="Limite d'elasticite" value="6.300000e+07" usepropertycurve="0"/>
+        <ALPX displayname="Coefficient de dilatation thermique" value="1.100000e-04" usepropertycurve="0"/>
+        <KX displayname="Conductivite thermique" value="0.310000" usepropertycurve="0"/>
+        <C displayname="Chaleur specifique" value="1470.000000" usepropertycurve="0"/>
+      </physicalproperties>
+      <custom/>
+    </material>
+    <material name="H7_ABS_1050" matid="9" description="Acrylonitrile Butadiene Styrene ABS (injection) - Bibliotheque officielle H7 CAD (1050 kg/m3)" propertysource="H7 CAD Standard v2.0 (h7cad.be)" appdata="">
+      <xhatch name="ANSI37" angle="0.000000" scale="1.000000"/>
+      <shaders/>
+      <swatchcolor RGB="CBD2D9">
+        <sldcolorswatch:Optical Ambient="0.450000" Transparency="0.000000" Diffuse="0.650000" Specularity="0.250000" Shininess="0.300000" Emission="0.000000"/>
+      </swatchcolor>
+      <physicalproperties>
+        <EX displayname="Module d'elasticite" value="2.300000e+09" usepropertycurve="0"/>
+        <NUXY displayname="Coefficient de Poisson" value="0.390000" usepropertycurve="0"/>
+        <GXY displayname="Module de cisaillement" value="8.273381e+08" usepropertycurve="0"/>
+        <DENS displayname="Masse volumique" value="1050.000000" usepropertycurve="0"/>
+        <SIGXT displayname="Limite de traction" value="4.200000e+07" usepropertycurve="0"/>
+        <SIGYLD displayname="Limite d'elasticite" value="4.000000e+07" usepropertycurve="0"/>
+        <ALPX displayname="Coefficient de dilatation thermique" value="8.500000e-05" usepropertycurve="0"/>
+        <KX displayname="Conductivite thermique" value="0.180000" usepropertycurve="0"/>
+        <C displayname="Chaleur specifique" value="1400.000000" usepropertycurve="0"/>
+      </physicalproperties>
+      <custom/>
+    </material>
+    <material name="H7_PLA_1240" matid="10" description="Acide polylactique PLA (impression 3D, teinte Orange H7) - Bibliotheque officielle H7 CAD (1240 kg/m3)" propertysource="H7 CAD Standard v2.0 (h7cad.be)" appdata="">
+      <xhatch name="ANSI37" angle="0.000000" scale="1.000000"/>
+      <shaders/>
+      <swatchcolor RGB="EA580C">
+        <sldcolorswatch:Optical Ambient="0.450000" Transparency="0.000000" Diffuse="0.650000" Specularity="0.250000" Shininess="0.400000" Emission="0.000000"/>
+      </swatchcolor>
+      <physicalproperties>
+        <EX displayname="Module d'elasticite" value="3.500000e+09" usepropertycurve="0"/>
+        <NUXY displayname="Coefficient de Poisson" value="0.360000" usepropertycurve="0"/>
+        <GXY displayname="Module de cisaillement" value="1.286765e+09" usepropertycurve="0"/>
+        <DENS displayname="Masse volumique" value="1240.000000" usepropertycurve="0"/>
+        <SIGXT displayname="Limite de traction" value="5.500000e+07" usepropertycurve="0"/>
+        <SIGYLD displayname="Limite d'elasticite" value="5.000000e+07" usepropertycurve="0"/>
+        <ALPX displayname="Coefficient de dilatation thermique" value="6.800000e-05" usepropertycurve="0"/>
+        <KX displayname="Conductivite thermique" value="0.130000" usepropertycurve="0"/>
+        <C displayname="Chaleur specifique" value="1800.000000" usepropertycurve="0"/>
+      </physicalproperties>
+      <custom/>
+    </material>
+  </classification>
+</mstns:materials>

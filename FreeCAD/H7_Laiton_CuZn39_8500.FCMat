@@ -1,0 +1,33 @@
+---
+# H7 CAD Official Material Library v2.0 (Native FreeCAD 1.0+ / 26.3 YAML)
+General:
+  UUID: "6539f98a-40bf-54f2-aaca-f35de69f1826"
+  Name: "H7_Laiton_CuZn39_8500"
+  Author: "H7 CAD"
+  License: "CC-BY-4.0"
+  Description: "Laiton de decolletage CuZn39Pb3 / CW614N - Bibliotheque officielle H7 CAD (8500 kg/m3)"
+  SourceURL: "https://h7cad.be"
+  ReferenceSource: "EN 12164 (CW614N)"
+Models:
+  Linear Elastic:
+    UUID: "7b561d1d-fb9b-44f6-9da9-56a4f74d7536"
+    Density: "8500 kg/m^3"
+    PoissonRatio: "0.34"
+    ShearModulus: "36.1940 GPa"
+    UltimateTensileStrength: "400 MPa"
+    YieldStrength: "160 MPa"
+    YoungsModulus: "97 GPa"
+  Thermal:
+    UUID: "9959d007-a970-4ea7-bae4-3eb1b8b883c7"
+    SpecificHeat: "380 J/kg/K"
+    ThermalConductivity: "123 W/m/K"
+    ThermalExpansionCoefficient: "20.5 µm/m/K"
+AppearanceModels:
+  Basic Rendering:
+    UUID: "f006c7e4-35b7-43d5-bbf9-c5d572309e6e"
+    AmbientColor: "(0.291, 0.240, 0.110, 1.0)"
+    DiffuseColor: "(0.831, 0.686, 0.314, 1.0)"
+    EmissiveColor: "(0.0, 0.0, 0.0, 1.0)"
+    Shininess: "0.72"
+    SpecularColor: "(0.932, 0.830, 0.570, 1.0)"
+    Transparency: "0"

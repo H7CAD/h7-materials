@@ -1,0 +1,33 @@
+---
+# H7 CAD Official Material Library v2.0 (Native FreeCAD 1.0+ / 26.3 YAML)
+General:
+  UUID: "09d451c3-5be1-511c-a00f-c0ac7210cd5d"
+  Name: "H7_ABS_1050"
+  Author: "H7 CAD"
+  License: "CC-BY-4.0"
+  Description: "Acrylonitrile Butadiene Styrene ABS (injection) - Bibliotheque officielle H7 CAD (1050 kg/m3)"
+  SourceURL: "https://h7cad.be"
+  ReferenceSource: "ISO 2580 (ABS)"
+Models:
+  Linear Elastic:
+    UUID: "7b561d1d-fb9b-44f6-9da9-56a4f74d7536"
+    Density: "1050 kg/m^3"
+    PoissonRatio: "0.39"
+    ShearModulus: "0.8273 GPa"
+    UltimateTensileStrength: "42 MPa"
+    YieldStrength: "40 MPa"
+    YoungsModulus: "2.3 GPa"
+  Thermal:
+    UUID: "9959d007-a970-4ea7-bae4-3eb1b8b883c7"
+    SpecificHeat: "1400 J/kg/K"
+    ThermalConductivity: "0.18 W/m/K"
+    ThermalExpansionCoefficient: "85 µm/m/K"
+AppearanceModels:
+  Basic Rendering:
+    UUID: "f006c7e4-35b7-43d5-bbf9-c5d572309e6e"
+    AmbientColor: "(0.279, 0.288, 0.298, 1.0)"
+    DiffuseColor: "(0.796, 0.824, 0.851, 1.0)"
+    EmissiveColor: "(0.0, 0.0, 0.0, 1.0)"
+    Shininess: "0.3"
+    SpecularColor: "(0.450, 0.450, 0.450, 1.0)"
+    Transparency: "0"
